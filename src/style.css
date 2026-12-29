@@ -67,3 +67,22 @@ button:not(:disabled):hover{filter:brightness(1.12)}
 .showcase li{display:grid;grid-template-columns:80px 1fr 100px;align-items:center;gap:12px}
 .showcase li i{height:16px;background:var(--sky);border-radius:8px}.showcase li b{text-align:right}
 .home{width:100%;margin-top:10px;background:var(--ink)}
+.landing {
+  color: #14231c;
+  background: #fbfcf7 repeating-linear-gradient(
+    transparent 0 31px, #dbe7e1 31px 32px);
+}
+.hero { text-align: left; }
+.hero > p, .showcase > p { color: #3f5449; }
+.hero .chips { justify-content: flex-start; }
+.hero input { border: 2px solid #14231c; border-radius: 4px; }
+.hero form button { background: #14523a; border-radius: 4px; }
+.chips button { border-color: #6f8a7c; background: #fbfcf7; }
+.landing nav { background: #14231c; }
+.landing .agents > div, .showcase .cards article {
+  border: 1px solid #14231c;
+  border-radius: 4px;
+}
+.strip i { border-radius: 2px; animation: none; }
+.showcase li i { background: #14523a; }
+.landing .resume { background: #14231c; color: #fff; }
